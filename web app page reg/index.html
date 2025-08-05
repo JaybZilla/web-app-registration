@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Registration Form</h1>
+    
+    <p>Please fill out this form with the required information</p>
+
+    <form>
+        <label for = "first-name">First Name:</label>
+        <input type="text" id="first-name" name="first-name" required>
+
+        <label for="last-name">Last Name:</label>
+        <input type="text" id="last-name" name="last-name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="pass">Create Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <label><input type="radio" name="program">Program</label><br>
+        <label><input type="radio" name="year-level">Year Level</label><br>
+        <label><input type="checkbox" name="terms" required>I accept the <a href="#">terms and conditions</a></label>
+
+        <label for="profile-picture">Upload a profile picture:</label>
+        <input type="file" id="profile-picture" name="profile-picture">
+
+        <label for="birthdate">Birthdate:</label>
+        <input type="date" id="birthdate" name="birthdate" required>
+
+        <label for="specialization">Specialization:</label>
+        <select id="specialization" name="specialization" required>
+            <option value="">(select one)</option>
+            <option value="specialization1">Specialization A</option>
+            <option value="specialization2">Specialization B</option>
+        </select>
+
+        <label for="bio">Bio:</label>
+        <textarea id="bio" name="bio" rows="4" required>I like coding on the beach...</textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
